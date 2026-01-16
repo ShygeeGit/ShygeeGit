@@ -1,4 +1,4 @@
-- Yo I'm Shygee, An 18 year old programmer. I'm fluent in Haxe and have been learning GDScript, Lua, and C#! I mostly code for FNF Mods but I plan to lean towards actual game development soon.
+- Yo I'm Shygee, A 19 year old programmer. I'm fluent in Haxe and have been learning GDScript, Lua, and C#! I mostly code for FNF Mods but I plan to lean towards actual game development soon.
 - Yea that's about it tbh.
 
 <!---
